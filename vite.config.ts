@@ -1,3 +1,4 @@
+import { cloudflare } from '@cloudflare/vite-plugin'
 import preact from '@preact/preset-vite'
 import { defineConfig } from 'vite'
 
@@ -7,5 +8,5 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  plugins: [preact()],
+  plugins: [preact(), cloudflare()],
 })

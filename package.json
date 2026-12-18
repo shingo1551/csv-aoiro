@@ -6,17 +6,20 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "tsc -b && cf deploy"
   },
   "dependencies": {
     "preact": "^11.3.0"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.1.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.12",
     "@vitejs/devtools": "^0.9.2",
     "@vitejs/devtools-rolldown": "^0.9.2",
     "@vitejs/devtools-vite": "^0.9.2",
+    "cf": "^1.1.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.3"
   }

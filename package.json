@@ -10,7 +10,8 @@
     "deploy": "tsc -b && cf deploy"
   },
   "dependencies": {
-    "preact": "^11.3.0"
+    "preact": "^11.3.0",
+    "preact-iso": "^2.12.2"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.1.1",
